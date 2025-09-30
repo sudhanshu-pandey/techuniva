@@ -1,0 +1,11 @@
+services:
+  - type: static_site
+    name: techuniva
+    buildCommand: ""
+    publishDir: "/"
+    pullRequestPreviewsEnabled: true
+    autoDeploy: true
+    domains:
+      - techuniva.tech
+      - www.techuniva.tech
+
